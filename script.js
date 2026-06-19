@@ -1,4 +1,4 @@
-const API_KEY = "58a9efacb58c4a3e8d4a48797ca7f876";
+const API_KEY = "58a9efacb58c4a*******";
 
 // Flip to false once everything is working the way you want —
 // these logs are just so you can see exactly what URL is being
